@@ -100,7 +100,7 @@ table, td {
   </tr>
   <tr>
     <td>2026 Dec</td>
-    <td>Academia Sinica Institute of Astronomy and Astrophysics (ASIAA) colloquium, Taipei, Taiwan [Upcoming]</td>
+    <td>Academia Sinica Institute of Astronomy and Astrophysics (ASIAA) colloquium, Taipei, Taiwan</td>
   </tr>
   <tr>
     <td>2026 Oct</td>
