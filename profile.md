@@ -88,11 +88,15 @@ table, td {
 <table cellpadding=0 cellspacing=0 style="width:100%">
   <tr>
     <td style="width:75px">2027 Jan</td>
-    <td>Tohoku University Astronomical Institute visit, Sendai, Japan [Upcoming]</td> 
+    <td>Tohoku University Astronomical Institute seminar, Sendai, Japan [Upcoming]</td> 
+  </tr>
+    <tr>
+    <td>2027 Jan</td>
+    <td>University of Tokyo Kavli Institute for the Physics and Mathematics of the Universe (IMPU) seminar, Tokyo, Japan [Upcoming]</td>
   </tr>
   <tr>
     <td>2027 Jan</td>
-    <td>University of Tokyo Research Center for the Early Universe (RESCEU) visit, Tokyo, Japan [Upcoming]</td>
+    <td>University of Tokyo Research Center for the Early Universe (RESCEU) seminar, Tokyo, Japan [Upcoming]</td>
   </tr>
   <tr>
     <td>2027 Jan</td>
