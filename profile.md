@@ -90,13 +90,13 @@ table, td {
     <td style="width:75px">2027 Jan</td>
     <td>Tohoku University Astronomical Institute seminar, Sendai, Japan [Upcoming]</td> 
   </tr>
-    <tr>
-    <td>2027 Jan</td>
-    <td>University of Tokyo Kavli Institute for the Physics and Mathematics of the Universe (IMPU) seminar, Tokyo, Japan [Upcoming]</td>
-  </tr>
   <tr>
     <td>2027 Jan</td>
     <td>University of Tokyo Research Center for the Early Universe (RESCEU) seminar, Tokyo, Japan [Upcoming]</td>
+  </tr>
+  <tr>
+    <td>2027 Jan</td>
+    <td>University of Tokyo Kavli Institute for the Physics and Mathematics of the Universe (IMPU) seminar, Tokyo, Japan [Upcoming]</td>
   </tr>
   <tr>
     <td>2027 Jan</td>
